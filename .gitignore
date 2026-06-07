@@ -1,0 +1,20 @@
+# STM32CubeIDE for VS Code
+/patterns_in_randomness_otp_c562re_cmake/.settings/
+/patterns_in_randomness_otp_c562re_cmake/.vscode/
+/patterns_in_randomness_otp_c562re_cmake/arch/
+/patterns_in_randomness_otp_c562re_cmake/build/
+/patterns_in_randomness_otp_c562re_cmake/cmake/
+/patterns_in_randomness_otp_c562re_cmake/generated/
+/patterns_in_randomness_otp_c562re_cmake/stm32c5xx_dfp/
+/patterns_in_randomness_otp_c562re_cmake/stm32c5xx_drivers/
+/patterns_in_randomness_otp_c562re_cmake/user_modifiable/
+/patterns_in_randomness_otp_c562re_cmake/utilities/
+.clangd
+CMakePresets.JSON
+
+# User files
+/Assets/Tools/
+/Assets/Videos/
+/Assets/Docs/
+/Assets/Libs/
+/Assets/Images/HighRes/
